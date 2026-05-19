@@ -1,0 +1,22 @@
+# Credenciales y configuración local
+.env
+
+# Entorno virtual
+env/
+venv/
+.venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDEs
+.vscode/
+.idea/
+*.swp
